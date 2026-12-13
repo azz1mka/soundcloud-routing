@@ -1,15 +1,21 @@
 payload:
-  # основа
-  - DOMAIN-SUFFIX,soundcloud.com
-  - DOMAIN-SUFFIX,soundcloud.cloud
-  - DOMAIN-SUFFIX,sndcdn.com
+  # SoundCloud
+  - soundcloud.com
+  - +.soundcloud.com
+  - +.soundcloud.cloud
+  - +.sndcdn.com
 
-  # аналитика
-  - DOMAIN,sdk-04.moengage.com
-  - DOMAIN-SUFFIX,moengage.com
-  - DOMAIN-SUFFIX,appsflyersdk.com
-  - DOMAIN,api-sdk.datadome.co
-  - DOMAIN-SUFFIX,statsigapi.net
+  # MoEngage
+  - sdk-04.moengage.com
+
+  # AppsFlyer
+  - +.appsflyersdk.com
+
+  # DataDome
+  - api-sdk.datadome.co
+
+  # Statsig
+  - +.statsigapi.net
 
   # Firebase
-  - DOMAIN,firebaseinstallations.googleapis.com
+  - firebaseinstallations.googleapis.com
